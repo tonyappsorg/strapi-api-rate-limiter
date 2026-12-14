@@ -1,0 +1,25 @@
+{
+  "name": "strapi-api-rate-limiter",
+  "version": "0.1.0",
+  "description": "Configurable per-IP Content API rate limiter for Strapi 5",
+  "license": "UNLICENSED",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0"
+  },
+  "devDependencies": {
+    "@strapi/strapi": "5.66.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["strapi", "strapi5", "middleware", "rate-limit"]
+}
