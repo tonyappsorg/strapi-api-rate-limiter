@@ -5,11 +5,11 @@ admin panel extension or runtime dependencies beyond Strapi.
 
 ## Install
 
-Install the package from GitHub, then add it to `config/middlewares.ts` in your
+Install the package from npm, then add it to `config/middlewares.ts` in your
 Strapi app:
 
 ```sh
-npm install github:tonyappsorg/strapi-api-rate-limiter
+npm install strapi-api-rate-limiter
 ```
 
 ```ts
@@ -61,3 +61,7 @@ this bounds memory use but permits a high-cardinality IP flood to reset old
 buckets.
 
 Tested with Strapi 5.66.0 and Node.js 22.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

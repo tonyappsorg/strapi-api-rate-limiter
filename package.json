@@ -2,7 +2,18 @@
   "name": "strapi-api-rate-limiter",
   "version": "0.1.0",
   "description": "Configurable per-IP Content API rate limiter for Strapi 5",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonyappsorg/strapi-api-rate-limiter.git"
+  },
+  "homepage": "https://github.com/tonyappsorg/strapi-api-rate-limiter#readme",
+  "bugs": {
+    "url": "https://github.com/tonyappsorg/strapi-api-rate-limiter/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": ["dist"],
